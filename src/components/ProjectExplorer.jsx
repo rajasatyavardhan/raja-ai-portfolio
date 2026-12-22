@@ -290,7 +290,11 @@ function ProjectModal({ project, onClose }) {
               <h3 id="project-detail-title" className="mt-3 text-3xl font-semibold tracking-tight text-ink sm:text-4xl">{project.title}</h3>
               {project.subtitle && <p className="mt-2 font-medium text-slate-500">{project.subtitle}</p>}
               <div className="mt-4 flex flex-wrap gap-2">
-                <span c…89 tokens truncated…er-blue-100 bg-blue-50 px-4 py-3 text-sm leading-6 text-blue-950">
+                <span className="rounded-full bg-slate-950 px-3 py-1 text-xs font-semibold text-white">{project.status}</span>
+                <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-800">{project.category}</span>
+              </div>
+              {project.why && (
+                <p className="mt-5 rounded-2xl border border-blue-100 bg-blue-50 px-4 py-3 text-sm leading-6 text-blue-950">
                   <span className="font-semibold">Problem: </span>{project.why}
                 </p>
               )}
