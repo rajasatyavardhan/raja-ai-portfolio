@@ -25,23 +25,3 @@ document.querySelectorAll('[data-service]').forEach(function(card){
  });
 });
 
-/* Discoverable business pages while preserving the existing homepage design */
-(() => {
-  const footer = document.querySelector('footer');
-  if (!footer) return;
-  const nav = document.createElement('nav');
-  nav.setAttribute('aria-label', 'Raja Builds information');
-  nav.style.cssText = 'display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:center;margin:1.25rem 0;font-size:.9rem;';
-  [
-    ['Services', '/services/'],
-    ['About Raja', '/about/'],
-    ['Contact', '/#contact']
-  ].forEach(([label, href]) => {
-    const link = document.createElement('a');
-    link.textContent = label;
-    link.href = href;
-    link.style.cssText = 'color:inherit;text-decoration:underline;text-underline-offset:3px;';
-    nav.appendChild(link);
-  });
-  footer.appendChild(nav);
-})();
