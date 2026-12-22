@@ -1536,3 +1536,5 @@ section[id] { scroll-margin-top:100px; }
 .business-dialog-copy .pill{display:inline-block}
 @media(max-width:700px){.business-dialog-inner{padding:20px}.business-dialog-grid{grid-template-columns:1fr;gap:20px}.business-dialog-copy h2{font-size:27px}.scene-toolbar{align-items:start}.scene-toolbar p{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.project-scene-svg *{animation:none!important;transition:none!important}.scene-replay{display:none}}
+
+.portal-world-cinema{background:radial-gradient(ellipse at top,#824a3e 0,#3a193e 48%,#1b142e 95%);color:#fff4d8}

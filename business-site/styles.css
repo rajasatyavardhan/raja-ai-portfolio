@@ -128,3 +128,5 @@ body{overflow-x:clip}
 @media(prefers-reduced-motion:reduce){.project-scene-svg *{animation:none!important;transition:none!important}.scene-replay{display:none}}
 
 @media(max-width:740px){.topbar .brand-sub{font-size:7px;letter-spacing:.01em;white-space:normal;max-width:150px;line-height:1.4}.nav a.profile-link{display:none!important}}
+
+.project-art.g1g2{background:linear-gradient(130deg,#183c62,#317476);color:#f6fbfd}.project-art.cinema{background:radial-gradient(ellipse at top,#824a3e 0,#3a193e 48%,#1b142e 95%);color:#fff4d8}

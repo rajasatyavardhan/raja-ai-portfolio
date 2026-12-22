@@ -2,7 +2,7 @@ import React from "react";
 import { Download, Github, Linkedin, Mail, MapPin } from "lucide-react";
 import Section from "./Section.jsx";
 
-const linkedinUrl = "https://www.linkedin.com/in/t-raja-satya-vardhan-reddy-05b1b8191";
+const linkedinUrl = "https://www.linkedin.com/in/raja-satya-vardhana-reddy-thippareddy-05b1b8191/";
 const resumeUrl = `${import.meta.env.BASE_URL}Raja_Resume.pdf`;
 
 export default function Contact() {

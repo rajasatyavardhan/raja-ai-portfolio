@@ -81,10 +81,11 @@ export const featuredProjects = [
     why:
       "Flight delays affect passengers, airlines, airports, and business operations. Prediction can support better planning.",
     description:
-      "Built a large-scale flight delay prediction pipeline using more than 60 million U.S. flight records. The project combines PySpark, cloud data processing, machine learning, Elasticsearch, and Kibana dashboards for operational analytics.",
+      "Built a large-scale flight delay prediction pipeline using more than 60 million U.S. flight records. The project combines PySpark, cloud data processing, neural-network prediction, Elasticsearch, and Kibana dashboards for operational analytics.",
     tech: [
       "PySpark",
       "Random Forest",
+      "Neural networks",
       "GCP VM",
       "Logstash",
       "Elasticsearch",
@@ -368,41 +369,118 @@ export const clientProjects = [
   },
   {
     "title": "AI Driving School",
-    "subtitle": "Hamilton & Burlington website preview",
-    "category": "Website Preview / Local Business",
-    "status": "Preview / not a launched business website",
-    "publication": "Preview",
+    "subtitle": "Hamilton & Burlington driving lessons website",
+    "category": "Client Website / Local Business",
+    "status": "Live website",
+    "publication": "Live website",
     "why": "Learners need to understand lesson options, service areas, and how to contact an instructor quickly.",
-    "description": "Created a mobile-friendly website preview for AI Driving School serving Hamilton and Burlington. The concept organizes lesson options, local service information, and enquiry calls to action into an approachable experience.",
+    "description": "Built a responsive driving school website to organise lesson options, local service information, and enquiry calls to action.",
     "tech": [
-      "Website prototyping",
-      "Responsive interface design",
+      "Responsive web development",
       "Content structure",
-      "Local service presentation"
+      "Local SEO",
+      "Website deployment"
     ],
     "highlights": [
-      "Designed for students exploring driving lessons in Hamilton and Burlington.",
+      "Created local service pages for Hamilton and Burlington.",
       "Made package information and contact actions easier to find.",
-      "Prepared as a reviewable concept while business details and launch requirements are confirmed."
+      "Configured website ownership and search visibility tools; refinements continue."
     ],
     "links": [
       {
-        "label": "View website preview",
-        "href": "https://ai-driving-school-rho.vercel.app/"
+        "label": "Visit live website",
+        "href": "https://www.ai-driving-school.com/"
       }
     ],
     "evidence": [
-      "Hosted website preview",
-      "Responsive page concept",
-      "Package and service-area presentation"
+      "Live public website",
+      "Responsive service pages",
+      "Contact and enquiry routes"
     ],
     "roles": [
       "Web Developer",
       "Frontend Developer",
       "Digital Services"
     ],
-    "note": "Preview only. Business launch, registration delivery, and conversion results are not represented as completed.",
+    "note": "Live website; lead and conversion results have not been measured.",
     "visualType": "driving"
+  },
+  {
+    "title": "G1 G2 Driving School",
+    "subtitle": "Existing website maintenance & migration preparation",
+    "category": "Client Website / Website Operations",
+    "status": "Live website · maintenance",
+    "publication": "Live website",
+    "why": "A driving school needs reliable course, location and registration information, especially when its hosting is changing.",
+    "description": "Contributed ongoing website maintenance, course and registration information updates, and hosting migration preparation for an existing driving school website.",
+    "tech": [
+      "Website maintenance",
+      "Content management",
+      "PHP hosting",
+      "Database backup",
+      "DNS planning"
+    ],
+    "highlights": [
+      "Updated seasonal course and registration information.",
+      "Worked with existing website and business workflows.",
+      "Prepared hosting and database migration materials without claiming the live migration is complete."
+    ],
+    "links": [
+      {
+        "label": "Visit live website",
+        "href": "https://g1-g2.com/"
+      }
+    ],
+    "evidence": [
+      "Live public website",
+      "Course and registration pages"
+    ],
+    "roles": [
+      "Web Developer",
+      "Technical Support",
+      "Website Operations"
+    ],
+    "note": "Maintenance and migration preparation for an existing site, not a claim of original development or completed live migration.",
+    "visualType": "driving"
+  },
+  {
+    "title": "The Cinema Costumes",
+    "subtitle": "Costume rental website & catalogue",
+    "category": "Client Website / Retail Catalogue",
+    "status": "Deployed website · ongoing refinement",
+    "publication": "Deployed website",
+    "why": "A costume rental business needs an engaging way for families and event organisers to explore costume choices.",
+    "description": "Developed a responsive, cinematic costume catalogue website with group and individual browsing, movement-driven presentation, and a WhatsApp enquiry route.",
+    "tech": [
+      "Responsive web development",
+      "Catalogue navigation",
+      "GitHub",
+      "Cloudflare Pages",
+      "WhatsApp integration"
+    ],
+    "highlights": [
+      "Organised costume categories and individual catalogue views.",
+      "Designed a theatrical visual experience for the retail catalogue.",
+      "Deployed the website; design refinement and client feedback continue."
+    ],
+    "links": [
+      {
+        "label": "Visit deployed website",
+        "href": "https://thecinema.pages.dev/"
+      }
+    ],
+    "evidence": [
+      "Deployed catalogue website",
+      "Category navigation",
+      "Enquiry route"
+    ],
+    "roles": [
+      "Web Developer",
+      "Frontend Developer",
+      "Digital Services"
+    ],
+    "note": "Deployed project undergoing refinement; no claim of final client approval or measured commercial results.",
+    "visualType": "cinema"
   }
 ]
 ];

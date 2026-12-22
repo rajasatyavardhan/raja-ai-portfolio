@@ -5,17 +5,27 @@ import Section from "./Section.jsx";
 
 const skillGroups = [
   ["Programming", ["Python", "SQL", "JavaScript", "HTML/CSS", "Git/GitHub"]],
-  ["ML / AI", ["scikit-learn", "TensorFlow/Keras", "PyTorch basics", "NLP", "Computer Vision", "LLM evaluation"]],
+  ["ML / AI", ["scikit-learn", "TensorFlow/Keras", "PyTorch", "Hugging Face Transformers", "NLP", "Computer Vision", "LLM evaluation"]],
   ["Data / Analytics", ["pandas", "NumPy", "Matplotlib", "Seaborn", "Model evaluation", "Dashboards"]],
-  ["Applied Systems", ["PySpark", "ESP32", "Blynk IoT", "OpenCV", "Ollama/local LLMs", "API workflows"]],
+  ["Applied Systems", ["PySpark", "Elasticsearch", "Logstash", "Kubernetes", "Linux fundamentals", "ESP32", "Blynk IoT", "OpenCV", "Ollama/local LLMs", "API workflows"]],
   ["Web / Business Automation", ["Responsive websites", "Forms", "WhatsApp handoff", "Vercel deployment", "SEO basics"]],
   ["Workflow", ["Jupyter", "Colab", "Kaggle", "VS Code", "Reports", "Presentations"]],
 ];
 
 const experience = [
   [
+    "AI Trainer - Handshake AI",
+    "Contract - Aug 2026 to Present",
+    "Evaluate AI-generated responses and contribute structured feedback for model training and evaluation.",
+  ],
+  [
+    "Shift Lead / Assistant Manager Duties - Hub Burritos",
+    "Hamilton, Ontario - Sep 2026 to Present",
+    "Coordinate daily shifts, customer service, staff training, and operational reporting, including sales reconciliation.",
+  ],
+  [
     "AI Annotator / LLM Evaluator - Outlier AI",
-    "Freelance contract - LLM evaluation and response-quality analysis - Nov 2025 to Present",
+    "Contract - LLM evaluation and response-quality analysis - Nov 2025 to Apr 2026",
     "Evaluated model outputs for reasoning quality, factual accuracy, hallucinations, safety, tone, clarity, and instruction-following using structured rubrics across text and multimodal tasks.",
   ],
   [
@@ -25,13 +35,13 @@ const experience = [
   ],
   [
     "Crew Trainer - Tim Hortons",
-    "Ottawa, Ontario - Jan 2024 to Aug 2025",
-    "Trained team members, maintained quality and service standards, handled high-volume customer workflows, and built reliable communication, prioritization, and pressure-management habits.",
+    "Greater Toronto Area, Ontario - Jan 2024 to Aug 2025",
+    "Promoted to Crew Trainer after six months. Trained team members, maintained quality and service standards, handled high-volume customer workflows, and built reliable communication, prioritization, and pressure-management habits.",
   ],
   [
     "Customer Service Representative / Operations Support - Biryaniwalla Ottawa",
-    "Nepean, Ontario - Jan 2026 to Present",
-    "Support daily restaurant operations including order coordination, customer communication, quality checks, and fast service while using the workflow experience to shape practical automation ideas.",
+    "Nepean, Ontario - Jan 2026 to Sep 2026",
+    "Supported daily restaurant operations including order coordination, customer communication, quality checks, and fast service while using the workflow experience to shape practical automation ideas.",
   ],
   [
     "AI/ML Project Developer - Academic + Portfolio Systems",

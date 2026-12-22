@@ -14,7 +14,7 @@ export default function Hero() {
           <a href="#projects" className="raja-button">Explore my projects <ArrowRight size={17} /></a>
           <a href={resumeUrl} className="raja-button secondary"><Download size={17} /> View résumé</a>
         </div>
-        <div className="raja-socials"><a href="https://github.com/rajasatyavardhan" target="_blank" rel="noreferrer"><Github size={16} /> GitHub</a><a href="https://www.linkedin.com/in/t-raja-satya-vardhan-reddy-05b1b8191" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a><a href="#contact">Get in touch ↗</a></div>
+        <div className="raja-socials"><a href="https://github.com/rajasatyavardhan" target="_blank" rel="noreferrer"><Github size={16} /> GitHub</a><a href="https://www.linkedin.com/in/raja-satya-vardhana-reddy-thippareddy-05b1b8191/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a><a href="#contact">Get in touch ↗</a></div>
       </div>
       <aside className="raja-portrait-card" aria-label="Meet Raja">
         <img src="/raja-portrait.webp" width="340" height="425" alt="Raja smiling in a navy blue suit" fetchPriority="high" />
