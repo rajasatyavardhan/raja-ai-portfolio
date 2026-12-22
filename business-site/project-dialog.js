@@ -13,11 +13,13 @@ dialog.setAttribute("aria-labelledby","business-project-title");
 document.body.append(dialog);
 let previousBodyOverflow = "";
 dialog.addEventListener("close",()=>{document.body.style.overflow=previousBodyOverflow;});
-document.querySelectorAll("a.project").forEach(card => {
+document.querySelectorAll("article.project").forEach(card => {
   const key = Object.keys(projects).find(key => card.querySelector(".project-art."+key));
   const project = projects[key];
   if (!project) return;
-  card.addEventListener("click",event => {
+  const trigger=card.querySelector(".project-details");
+  if(!trigger) return;
+  trigger.addEventListener("click",event => {
     if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || typeof dialog.showModal !== "function") return;
     event.preventDefault();
     dialog.innerHTML = '<div class="business-dialog-inner"><div class="business-dialog-head"><small>BEHIND THE PROJECT</small><button class="business-dialog-close" aria-label="Close project details" type="button">×</button></div><div class="business-dialog-grid"><div class="project-scene"><div class="scene-viewport">'+sceneMarkup(project.type)+'</div><div class="scene-toolbar"><p>Concept illustration · not a live simulation</p><button class="scene-replay" type="button">↻ Replay animation</button></div></div><div class="business-dialog-copy"><span class="pill '+(project.status.toLowerCase().includes("preview")?"preview":"")+'">'+project.status+'</span><h2 id="business-project-title">'+project.title+'</h2><p>'+project.description+'</p><ul>'+project.points.map(point=>'<li>'+point+'</li>').join('')+'</ul><a class="btn" href="'+project.href+'" target="_blank" rel="noopener noreferrer">'+(project.status.toLowerCase().includes("deployed")?"Visit deployed website":"Visit live website")+' ↗</a></div></div></div>';
@@ -29,3 +31,4 @@ document.querySelectorAll("a.project").forEach(card => {
   });
 });
 dialog.addEventListener("click",event=>{if(event.target===dialog)dialog.close();});
+
