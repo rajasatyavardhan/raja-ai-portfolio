@@ -21,16 +21,6 @@
       "source": "/celebrations/",
       "destination": "https://hema-sri-sai-teja-engagement-2026.vercel.app/",
       "permanent": false
-    },
-    {
-      "source": "/india",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/india/:path*",
-      "destination": "/",
-      "permanent": true
     }
   ]
 }
