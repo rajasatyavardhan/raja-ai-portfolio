@@ -1,0 +1,8 @@
+/* Shared, accessible Raja Builds contact links. */
+.rb-contact-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0;max-width:100%}
+.rb-contact-actions .rb-contact-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 15px;border:1px solid #14222c;border-radius:10px;text-decoration:none;line-height:1.25;font-size:14px;font-weight:750;color:#14222c;background:#fffdf8;text-align:center;white-space:normal}
+.rb-contact-actions .rb-email{background:#14222c;color:#fff}
+.rb-contact-actions .rb-whatsapp{background:#216844;border-color:#216844;color:#fff}
+.rb-contact-actions .rb-contact-link:hover{box-shadow:0 3px 10px #14222c25;text-decoration:underline;text-underline-offset:3px}
+.rb-contact-actions .rb-contact-link:focus-visible{outline:3px solid #a13f30;outline-offset:3px}
+@media(max-width:520px){.rb-contact-actions{display:grid;grid-template-columns:1fr;gap:8px}.rb-contact-actions .rb-contact-link{width:100%;padding:13px 10px}}
